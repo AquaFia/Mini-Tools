@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Trial Of The Moon — The Twelve Diviners</title>
+<style>
+:root{--ink:#33291f;--soft:#76634c;--gold:#a17b42;--line:#bcaa87;--paper:#f3e8d0}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at center,#54483e,#201d1b);font-family:Georgia,'Times New Roman',serif;color:var(--ink)}
+.book{max-width:1510px;margin:42px auto;padding:0 25px;display:grid;grid-template-columns:1fr 1fr;filter:drop-shadow(0 22px 27px #0008)}
+.page{position:relative;min-height:1000px;padding:57px 49px 45px;background:repeating-linear-gradient(0deg,transparent 0px,#846c4505 2px,transparent 4px),radial-gradient(ellipse at 20% 14%,#fff9eb 0%,#f4ead6 55%,#e2cca5 130%);border:1px solid #c8ac78;display:flex;flex-direction:column;gap:0}
+.page:first-child{border-radius:9px 1px 1px 9px;box-shadow:inset -15px 0 24px #69502c22,inset 7px 0 12px #fff7e5}
+.page:last-child{border-radius:1px 9px 9px 1px;box-shadow:inset 15px 0 24px #69502c22,inset -7px 0 12px #fff7e5}
+.page:before{content:"";position:absolute;inset:20px;border:1px solid #ad89545a;pointer-events:none}
+.page:after{content:"";position:absolute;inset:25px;border:1px solid #ad895423;pointer-events:none}
+.topline{display:flex;justify-content:space-between;text-transform:uppercase;letter-spacing:2px;font:10px Arial,sans-serif;color:#806845;margin-bottom:20px;gap:10px}
+.ornament{text-align:center;font-size:22px;color:var(--gold);line-height:1;margin-bottom:11px}
+h1{font-size:30px;letter-spacing:1.1px;text-align:center;margin:0;line-height:1.18;font-weight:normal}
+h2{font-size:22px;text-align:center;margin:0;font-weight:normal;letter-spacing:.9px}
+.subtitle{text-align:center;font-style:italic;color:var(--soft);font-size:12px;line-height:1.45;margin:7px 10px 15px}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:9px 0 16px}
+.intro{font-size:12px;line-height:1.55;text-align:justify;color:#5b4b3a;margin:0 0 17px}
+.section{text-align:center;text-transform:uppercase;letter-spacing:2.6px;color:#8d7044;font:10px Arial,sans-serif;margin-bottom:10px}
+.entry{display:grid;grid-template-columns:39px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid #a88a5c50;break-inside:avoid}
+.entry:last-of-type{border-bottom:none}
+.number{font-size:16px;color:#9b7c4c;text-align:center;padding-top:1px;font-variant:small-caps}
+.name{font-size:16px;font-weight:bold;line-height:1.25;margin:0}
+.domain{font-style:italic;font-size:11px;color:#846744;margin-top:3px;line-height:1.35}
+.desc{font-size:12px;line-height:1.5;margin:7px 0 0;text-align:justify}
+.tag{font:8px Arial,sans-serif;letter-spacing:1px;color:#8c6b3c;border:1px solid #bca478;padding:2px 5px;margin-left:7px;vertical-align:2px;text-transform:uppercase;white-space:nowrap}
+.footer{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-style:italic;color:#937d5a;margin-top:auto;padding-top:20px}
+.controls{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 15px 0;flex-wrap:wrap;font:13px Arial,sans-serif;color:#f6efdc}
+button{background:#e5d2a9;border:1px solid #9b783d;color:#342718;border-radius:5px;padding:9px 13px;font:600 12px Arial,sans-serif;cursor:pointer}
+button:hover{background:#f8e7c4}
+.note{text-align:center;color:#dbc8a3;font:12px Arial,sans-serif;margin:12px 10px 35px}
+@media(max-width:980px){.book{max-width:670px;grid-template-columns:1fr;padding:0 12px;gap:18px}.page{min-height:unset;padding:48px 35px 35px}.page:first-child,.page:last-child{border-radius:7px;box-shadow:inset 0 0 14px #69502c18}}
+@media(max-width:470px){.page{padding:42px 27px 30px}.page:before{inset:12px}.page:after{inset:16px}.desc{font-size:11px}.name{font-size:15px}.book{margin-top:20px}}
+@media print{ @page{size:A4 portrait;margin:0} body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.controls,.note{display:none}.book{display:block;padding:0;margin:0;max-width:none;filter:none}.page{width:210mm;height:297mm;min-height:0;max-height:297mm;margin:0;page-break-after:always;break-after:page;border-radius:0!important;padding:19mm 17mm 15mm;box-shadow:none!important}.page:last-child{page-break-after:auto}.entry{padding:9px 0}.desc{font-size:11.3px;line-height:1.42}.intro{font-size:11.5px}.footer{padding-top:12px}}
+</style>
+</head>
+<body>
+<div class="controls"><span>TRIAL OF THE MOON — TWO-PAGE HISTORICAL REGISTER</span><button onclick="window.print()">Print / Save as PDF</button></div>
+<main class="book">
+<section aria-label="Page one, younger divinities" class="page">
+<div class="topline"><span>Trial Of The Moon</span><span>Volume I · Page LX</span></div>
+<div class="ornament">✦ ☽ ✦</div>
+<h1>The Twelve Diviners</h1>
+<div class="subtitle">A Historical Register of the Divine Pantheon and Its Appointed Heirs</div>
+<div class="rule"></div>
+<p class="intro">The twelve Diviners of Akailem and their two designated heirs are recorded below from youngest to eldest. Although precise birthdates have faded from the historical record, the sequence in which the original Diviners attained their full powers remains documented.</p>
+<div class="section">The Younger Divinities</div>
+<article class="entry"><div class="number">I</div><div><div class="name">Lord Nash <span class="tag">Heir</span></div><div class="domain">Designated Heir to Space</div><p class="desc">A sociable Space Wielder and apprentice of Lord Orion, selected as his designated heir. His approachable manner often conceals his true emotions.</p></div></article>
+<article class="entry"><div class="number">II</div><div><div class="name">Lord Vitaly</div><div class="domain">Diviner of Life · Everglaze Kingdom</div><p class="desc">The youngest of the original twelve Diviners and the deity revered in Everglaze. Possessing authority over life itself, Lord Vitaly is known for his playful nature and preference for a childlike appearance. He is Lady Kamelia’s younger brother.</p></div></article>
+<article class="entry"><div class="number">III</div><div><div class="name">Lady Arya</div><div class="domain">Diviner of Music · The Oceans of Akailem</div><p class="desc">A merfolk deity whose command of music and sound can produce extraordinary effects. Lady Arya is known for her mischievous conduct, her many nicknames for others, and her friendship with Lord Vitaly and Lady Kamelia.</p></div></article>
+<article class="entry"><div class="number">IV</div><div><div class="name">Lady Kamelia</div><div class="domain">Diviner of Nature · Whistal Kingdom</div><p class="desc">The guardian of Whistal, whose command of plants and wildlife contributed to the kingdom’s growth. Lady Kamelia is deeply devoted to her family and companions, including her younger brother, Lord Vitaly.</p></div></article>
+<article class="entry"><div class="number">V</div><div><div class="name">Lady Luna <span class="tag">Heir</span></div><div class="domain">Designated Heir to the Moon · Honorary Star Diviner</div><p class="desc">The younger sister and designated heir of Lady Selene. Worshippers of the Moon Diviner bestowed upon Lady Luna the honorary title of Star Diviner.</p></div></article>
+<article class="entry"><div class="number">VI</div><div><div class="name">Lord Kronus</div><div class="domain">Diviner of Weather · Celus City</div><p class="desc">The deity associated with Celus City who commands the weather across Akailem, including storms and other atmospheric phenomena. Lord Kronus is the younger brother of Lord Okanos, the Time Diviner.</p></div></article>
+<article class="entry"><div class="number">VII</div><div><div class="name">Lady Selene</div><div class="domain">Diviner of the Moon · Yvem City</div><p class="desc">The Moon Diviner revered by the people of Yvem City. Lady Selene oversees the lunar domain and has named her younger sister, Lady Luna, as her designated successor.</p></div></article>
+<div class="footer"><span>Trial Of The Moon · Volume I</span><span>— LX —</span></div>
+</section>
+<section aria-label="Page two, elder divinities" class="page">
+<div class="topline"><span>Trial Of The Moon</span><span>Volume I · Page LXI</span></div>
+<div class="ornament">✦ ☼ ✦</div>
+<h2>The Twelve Diviners</h2>
+<div class="subtitle">Continuation of the Register</div>
+<div class="rule"></div>
+<div class="section">The Elder Divinities</div>
+<article class="entry"><div class="number">VIII</div><div><div class="name">Lord Okanos</div><div class="domain">Diviner of Time · Celus City</div><p class="desc">A former sorcerer who commands the passage of time. Lord Okanos is associated with Celus City and is the elder brother of Lord Kronus, the Weather Diviner.</p></div></article>
+<article class="entry"><div class="number">IX</div><div><div class="name">Lady Charity</div><div class="domain">Diviner of Love · Ereness Kingdom</div><p class="desc">The Love Diviner worshipped in Ereness, capable of perceiving and influencing affection toward people and other things. Lady Charity is known for her accepting disposition and is the younger cousin of Lord Regan.</p></div></article>
+<article class="entry"><div class="number">X</div><div><div class="name">Lady Edith</div><div class="domain">Diviner of War · Daemiya Region</div><p class="desc">The deity of the Daemiya Region, whose mastery of warfare includes the ability to incite conflict and draw strength from it. Legends associate Lady Edith with the division of Akailem into Vexilaw and Kavilaw.</p></div></article>
+<article class="entry"><div class="number">XI</div><div><div class="name">Lady Eirene</div><div class="domain">Diviner of Peace · No Designated Territory</div><p class="desc">An elusive deity associated with a white cloak and few public appearances. Lady Eirene is said to work quietly, and surviving accounts of her activities often differ.</p></div></article>
+<article class="entry"><div class="number">XII</div><div><div class="name">Lord Nyxon</div><div class="domain">Diviner of Death · Nixten Kingdom</div><p class="desc">The deity revered in Nixten, responsible for matters concerning the deceased and able to sense grief among the living. Lord Nyxon is known for his friendship with Lord Orion.</p></div></article>
+<article class="entry"><div class="number">XIII</div><div><div class="name">Lord Regan</div><div class="domain">Diviner of the Sun · Ereness Kingdom</div><p class="desc">The Sun Diviner worshipped in Ereness. Despite his composed appearance, Lord Regan is noted for his spontaneous nature. He is the elder cousin of Lady Charity.</p></div></article>
+<article class="entry"><div class="number">XIV</div><div><div class="name">Lord Orion</div><div class="domain">Diviner of Space · Space Region</div><p class="desc">The eldest of the original twelve Diviners, entrusted with safeguarding Akailem and the surrounding reaches of space. Lord Orion is a respected guardian and the mentor of Lord Nash, his designated heir.</p></div></article>
+<div class="footer"><span>Trial Of The Moon · Volume I</span><span>— LXI —</span></div>
+</section>
+</main>
+<p class="note">Tip: Open this file in a browser. Choose “Print / Save as PDF” to create two printable pages for your Google Doc.</p>
+</body></html>

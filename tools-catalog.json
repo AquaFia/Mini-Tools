@@ -130,6 +130,14 @@
       "accent": "#FF0000",
       "description": "The Funeral Meme Post Maker.",
       "tags": ["memes", "generator"]
+    },
+    {
+      "title": "Moon Trial Book",
+      "file": "tools/apps/worldbuilding/Trial Of The Moon.html",
+      "icon": "▧",
+      "accent": "#FF0000",
+      "description": "The book read in Chapter 21 of Crossover 2.",
+      "tags": ["crossover", "book", "lore"]
     }
   ]
 }

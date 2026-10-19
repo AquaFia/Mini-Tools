@@ -109,6 +109,39 @@
           </section>
         </section>
 
+        <section id="groupsView" class="tab-view">
+          <section class="page-head"><div><span class="kicker">World database</span><h1>🏛️ Groups</h1><p>Explore families, organizations, and factions in Akailem.</p></div></section>
+          <section class="explorer character-explorer-page">
+            <div class="explorer-toolbar"><div><h2>Group Explorer</h2><small id="groupCount">Loading groups…</small></div>
+              <div class="view-group" aria-label="Group view">
+                <button class="group-view-btn view-btn active" data-group-view="cards" type="button">▦ Cards</button>
+                <button class="group-view-btn view-btn" data-group-view="compact" type="button">☷ Compact</button>
+                <button class="group-view-btn view-btn" data-group-view="table" type="button">▤ Table</button>
+              </div></div>
+            <div class="filter-layout"><aside class="card filters" aria-label="Group filters">
+              <div class="filters-heading"><strong>🔎 Filters</strong><button id="resetGroupFilters" class="reset-filters" type="button">↺ Reset all</button></div>
+              <div class="filter-group"><label for="groupType">Type</label><select id="groupType"><option value="">All types</option></select></div>
+            </aside><div id="groupResults" aria-live="polite"><div class="card empty">Loading groups…</div></div></div>
+          </section>
+        </section>
+
+        <section id="locationsView" class="tab-view">
+          <section class="page-head"><div><span class="kicker">World database</span><h1>📍 Locations</h1><p>Explore places, regions, and dimensions in Akailem.</p></div></section>
+          <section class="explorer character-explorer-page">
+            <div class="explorer-toolbar"><div><h2>Location Explorer</h2><small id="placeCount">Loading locations…</small></div>
+              <div class="view-group" aria-label="Location view">
+                <button class="place-view-btn view-btn active" data-place-view="cards" type="button">▦ Cards</button>
+                <button class="place-view-btn view-btn" data-place-view="compact" type="button">☷ Compact</button>
+                <button class="place-view-btn view-btn" data-place-view="table" type="button">▤ Table</button>
+              </div></div>
+            <div class="filter-layout"><aside class="card filters" aria-label="Location filters">
+              <div class="filters-heading"><strong>🔎 Filters</strong><button id="resetPlaceFilters" class="reset-filters" type="button">↺ Reset all</button></div>
+              <div class="filter-group"><label for="placeDimension">Dimension</label><select id="placeDimension"><option value="">All dimensions</option></select></div>
+              <div class="filter-group"><label for="placeRegion">Region</label><select id="placeRegion"><option value="">All regions</option></select></div>
+            </aside><div id="placeResults" aria-live="polite"><div class="card empty">Loading locations…</div></div></div>
+          </section>
+        </section>
+
         <section id="placeholderView" class="tab-view">
           <section class="page-head">
             <div>

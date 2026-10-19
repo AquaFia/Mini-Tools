@@ -85,3 +85,16 @@ button,input,select{font:inherit}.app{display:grid;grid-template-columns:var(--s
 .coming-soon{padding:50px 24px;text-align:center;max-width:760px}.coming-soon-icon{font-size:48px}.coming-soon h2{margin:12px 0 6px}.coming-soon p{color:var(--muted);max-width:520px;margin:0 auto}
 .character-explorer-page{margin-top:0}
 @media(max-width:720px){.story-glance{grid-template-columns:1fr}}
+
+a,a:visited{color:#77d9ff;text-decoration-color:currentColor;text-underline-offset:3px}a:hover,a:focus-visible{color:#b8efff;text-decoration-thickness:2px}body.light a,body.light a:visited{color:#075c9c}body.light a:hover,body.light a:focus-visible{color:#064476}a.primary,a.primary:visited{color:#fff}.profile-tag,.profile-tag:visited{color:#bdefff}body.light .profile-tag,body.light .profile-tag:visited{color:#075c9c}.filters-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}.reset-filters{border:1px solid var(--accent);background:var(--panel2);color:var(--text);border-radius:9px;padding:7px 10px;cursor:pointer;white-space:nowrap}.reset-filters:hover,.reset-filters:focus-visible{background:var(--accent);color:#fff}
+
+.group-card { cursor:pointer; }
+.group-card .character-info p {font-size:.85rem;line-height:1.5;color:var(--muted);margin-top:8px;}
+[data-group-profile] {cursor:pointer;}
+
+/* Relations navigate within the hub rather than leaving for Notion. */
+button.profile-tag.internal-relation { font: inherit; cursor: pointer; border: 1px solid var(--accent); background: var(--panel2); color: var(--text); }
+button.profile-tag.internal-relation:hover, button.profile-tag.internal-relation:focus-visible { color: #fff; background: var(--accent); }
+/* Locations use the established explorer and profile visual language. */
+[data-place-profile] { cursor: pointer; }
+[data-place-profile]:hover { border-color: var(--accent); }

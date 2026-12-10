@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>DR-AU • Soundtrack Archive</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101019;color:#eae7ef;font:15px/1.5 system-ui,sans-serif}button,input,select{font:inherit}button,a,input,select{outline-offset:4px}button{cursor:pointer;color:inherit;background:#262538;border:1px solid #403b51;border-radius:8px;padding:10px 14px}button:hover,button.active{background:#44375b;border-color:#b195dc}a{color:#c6a9f1}header{padding:35px max(24px,5vw);border-bottom:1px solid #393449;background:radial-gradient(ellipse at 85% 0%,#39284d,transparent 65%)}.eyebrow{letter-spacing:.25em;color:#bba1e0;font-size:11px;text-transform:uppercase}h1{font-size:clamp(27px,4vw,47px);line-height:1.15;margin:10px 0}p{color:#ada8bb}main{display:grid;grid-template-columns:minmax(230px,1fr) minmax(340px,2.1fr);gap:24px;max-width:1450px;margin:auto;padding:25px}aside,article{background:#191925;border:1px solid #332f43;border-radius:16px;padding:20px;min-width:0}.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1}input,select{background:#12121d;color:#eee;border:1px solid #484057;border-radius:7px;padding:10px;width:100%}#library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.tile{text-align:left;padding:10px;min-width:0;background:#222133}.cover{aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border-radius:7px;background:radial-gradient(circle at 30% 20%,hsl(var(--h) 42% 38%),transparent 65%),linear-gradient(145deg,#252139,#14121e);font:38px Georgia,serif;color:#f0ddff;position:relative}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.tile small{display:block;color:#b9b1c6;font-size:11px}.tile strong{display:block;margin-top:8px;font-size:13px;overflow-wrap:anywhere}.hero{display:grid;grid-template-columns:160px 1fr;gap:22px;align-items:center;margin-bottom:20px}.hero h2{font-size:30px;margin:8px 0;line-height:1.15}.hero .cover{font-size:58px}.section{border-top:1px solid #373348;padding:18px 0}.section h3{margin:0 0 10px}.empty{color:#aaa3b7;font-size:13px}.track{display:flex;align-items:center;gap:12px;margin:8px 0;width:100%;text-align:left}.track span{flex:1}.track small{color:#c6b9d9}iframe{border:0;width:100%;border-radius:10px}#player{margin:14px 0;min-height:90px}details{border-top:1px solid #40394d;padding-top:14px;margin-top:16px}summary{cursor:pointer;color:#d7baf5}label{display:block;margin:10px 0 5px;font-size:13px;color:#bcb3cd}.formrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}footer{max-width:1450px;margin:auto;padding:0 25px 25px;color:#aaa3b7;font-size:12px}@media(max-width:700px){main{grid-template-columns:1fr;padding:12px}.hero{grid-template-columns:100px 1fr}.hero h2{font-size:24px}#library{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cover img{position:absolute;inset:0}.versions{border:1px solid #403b51;border-radius:8px;padding:10px 14px;margin:8px 0;background:#222133}.versions summary{color:#eae7ef}.versions summary small{color:#bba1e0;margin-left:10px}.versions .track{margin:8px 0 0}.track.selected{border-color:#b195dc;background:#44375b}.versions h4{margin:4px 0 12px;font-size:17px}.versions h5{margin:14px 0 7px;font-size:13px;color:#d7baf5}.inline-player{margin:0 0 16px;min-width:0}.inline-player:last-child{margin-bottom:0}.inline-player iframe{display:block}.inline-player a{display:inline-block;font-size:12px;margin-top:5px}.inline-player:has(.suno-embed){margin-bottom:10px}.versions h5{margin:10px 0 5px}.section-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;margin-bottom:10px}.section-heading h3{margin:0}.playlist-link{display:inline-block;padding:7px 12px;border:1px solid #65517f;border-radius:8px;background:#30263e;text-decoration:none;font-size:13px}.playlist-link:hover{background:#44375b}.playlist-buttons{display:flex;flex-wrap:wrap;gap:8px}.playlist-link:focus-visible{outline:2px solid #c6a9f1}</style></head><body><header><div class="eyebrow">Danganronpa • Crossover AU</div><h1>Soundtrack Archive</h1><p>Character themes, original songs and the music behind the story.</p></header><main><aside><div class="tabs"><button id="chars" class="active">Characters</button><button id="stories">Stories</button></div><input id="search" placeholder="Search collections…" aria-label="Search collections"><div id="library"></div><p class="empty">Select a collection to browse its music.</p></aside><article><div id="detail"></div></article></main><footer>Source-managed archive • Library updates are made in library.js. Noindex is a search-engine request, not access control. External platforms control playback and availability.</footer>
+<script src="library.js"></script>
+<script>
+const data=window.ARCHIVE_LIBRARY||[]; let mode='characters',selected=data[0]?.id;const $=id=>document.getElementById(id);function el(tag,txt,cls){let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
+function current(){return data.find(x=>x.id===selected)}function cover(c){let n=el('div',c.name.split(' ').slice(0,2).map(s=>s[0]).join(''),'cover');n.style.setProperty('--h',c.h);if(c.portrait){let im=el('img');im.src=c.portrait;im.alt=c.name+' portrait';im.onerror=()=>im.remove();n.append(im)}return n}function list(){let root=$('library');root.replaceChildren();let q=$('search').value.toLowerCase();data.filter(c=>c.type===mode&&c.name.toLowerCase().includes(q)).forEach(c=>{let b=el('button',undefined,'tile'+(c.id===selected?' active':''));b.append(cover(c),el('strong',c.name),el('small',(collectionMusic(c).length+(sunoPlaylist(c)?1:0))+' music entries'));b.onclick=()=>{selected=c.id;render()};root.append(b)});if(!root.children.length)root.append(el('p','No collections yet.','empty'));$('chars').classList.toggle('active',mode==='characters');$('stories').classList.toggle('active',mode==='stories')}
+function embed(t){let u=new URL(t.url);let match;if(t.provider==='suno'&&u.hostname==='suno.com'&&(match=u.pathname.match(/^\/song\/([a-f0-9-]{36})\/?$/i)))return 'https://suno.com/embed/'+match[1];if(t.provider==='spotify'&&u.hostname==='open.spotify.com'&&(match=u.pathname.match(/\/playlist\/([a-zA-Z0-9]+)\/?$/)))return 'https://open.spotify.com/embed/playlist/'+match[1];if(t.provider==='youtube'&&['youtube.com','www.youtube.com','music.youtube.com'].includes(u.hostname)&&/^[\w-]+$/.test(u.searchParams.get('list')||''))return 'https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(u.searchParams.get('list'));throw Error('Use the full song or playlist URL for the selected provider.')}function player(t){let root=el('div',undefined,'inline-player');let url;try{url=embed(t)}catch(e){root.append(el('p',e.message,'empty'));return root;}let frame=el('iframe');frame.loading="lazy";frame.src=url;frame.title=t.title || t.provider+' music player';frame.className=t.provider+'-embed';frame.height=t.provider==='suno'?150:t.provider==='spotify'?352:360;frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';root.append(frame);if(t.provider==='suno'){let a=el('a','Open song on Suno');a.href=t.url;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}if(t.provider==='youtube'&&location.protocol==='file:')root.append(el('p','YouTube requires HTTP(S) hosting; local files may trigger Error 153.','empty'));if(t.provider==='spotify')root.append(el('p','Full playback depends on Spotify account and browser conditions.','empty'));return root;}
+// A group title is optional; individual native embeds already show their song names.
+function entries(t){
+  const items=Array.isArray(t.versions)?t.versions:[t];
+  return items.map(v=>typeof v==='string'?{url:v}:v)
+    .filter(v=>v&&typeof v.url==='string'&&v.url.trim())
+    .map(v=>({...v,provider:t.provider,url:v.url.trim()}));
+}
+function hasMusic(t){return t&&['suno','spotify','youtube'].includes(t.provider)&&entries(t).length>0}
+// Top-level playlist fields are optional; legacy tracks remain supported.
+function collectionMusic(c){
+  const music=(c.tracks||[]).filter(hasMusic);
+  for(const provider of ['spotify','youtube']){
+    const url=typeof c[provider+'Playlist']==='string'?c[provider+'Playlist'].trim():'';
+    if(!url)continue;
+    const item={provider,url};
+    try{
+      const key=embed(item);
+      if(new URL(url).protocol!=='https:')continue;
+      if(!music.some(t=>t.provider===provider&&entries(t).some(v=>{try{return embed(v)===key}catch{return false}})))music.push(item);
+    }catch{music.push(item)}
+  }
+  return music;
+}
+function sunoPlaylist(c){
+  try{const u=new URL(c.sunoPlaylist);return u.protocol==='https:'&&u.hostname==='suno.com'&&/^\/(playlist|album|s)\/[^/]+\/?$/.test(u.pathname)?u.href:''}catch{return ''}
+}
+function playlistLinks(c,provider,tracks){
+  if(provider==='suno')return sunoPlaylist(c)?[sunoPlaylist(c)]:[];
+  return [...new Set(tracks.flatMap(entries).filter(v=>{try{embed(v);return new URL(v.url).protocol==='https:'}catch{return false}}).map(v=>v.url))];
+}
+function render(){
+  list();let c=current(),root=$('detail');root.replaceChildren();
+  if(!c){root.append(el('h2','Story soundtracks'),el('p','Story collections will appear here when added to library.js.'));return}
+  let hero=el('div',undefined,'hero'),info=el('div');
+  info.append(el('div',c.type==='characters'?'CHARACTER COLLECTION':'STORY COLLECTION','eyebrow'),el('h2',c.name),el('p',c.desc||'A collection of themes and soundtracks.'));
+  hero.append(cover(c),info);root.append(hero);
+  const music=collectionMusic(c);
+  const playlist=sunoPlaylist(c);
+  if(!music.length&&!playlist){root.append(el('p','No music added yet.','empty'));return}
+  for(let [provider,label] of [['suno','Original music • Suno'],['spotify','Curated playlists • Spotify'],['youtube','Curated playlists • YouTube']]){
+    const tracks=music.filter(t=>t.provider===provider);
+    const links=playlistLinks(c,provider,tracks);
+    if(!tracks.length&&!links.length)continue;
+    const sec=el('section',undefined,'section'),heading=el('div',undefined,'section-heading');heading.append(el('h3',label));
+    if(links.length){const buttons=el('div',undefined,'playlist-buttons');const name={suno:'Suno',spotify:'Spotify',youtube:'YouTube'}[provider];links.forEach((url,i)=>{const a=el('a','Open '+(links.length>1?'playlist '+(i+1):'full playlist')+' on '+name+' ↗','playlist-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';buttons.append(a)});heading.append(buttons);}
+    sec.append(heading);
+    tracks.forEach(t=>{
+      const group=el('div',undefined,'versions');
+      if(typeof t.title==='string'&&t.title.trim())group.append(el('h4',t.title.trim()));
+      entries(t).forEach(v=>group.append(player(v)));
+      sec.append(group);
+    });root.append(sec);
+  }
+}
+
+function switchMode(m){mode=m;selected=data.find(x=>x.type===m)?.id;$('search').value='';render()}$('chars').onclick=()=>switchMode('characters');$('stories').onclick=()=>switchMode('stories');$('search').oninput=list;render();if(!window.ARCHIVE_LIBRARY)$('detail').prepend(el('p','library.js could not load. Keep it next to index.html.'));
+</script></body></html>

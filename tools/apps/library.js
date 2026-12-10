@@ -1,0 +1,375 @@
+// Edit this file to update the website for everyone. No browser storage.
+// Use full Suno /song/ URLs, Spotify /playlist/ URLs or YouTube playlist URLs.
+// Put portraits in portraits/.
+// sunoPlaylist: optional full Suno collection URL; leave blank if unavailable.
+// Fill spotifyPlaylist and youtubePlaylist for both the embed and playlist button. Leave blank if unavailable.
+// Additional playlists can still be added inside tracks.
+// Example track (copy inside any tracks array, with a comma between entries):
+// { provider: 'suno', url: 'https://suno.com/song/SONG-ID' },
+// { provider: 'spotify', url: 'https://open.spotify.com/playlist/PLAYLIST-ID' },
+// { provider: 'youtube', url: 'https://www.youtube.com/playlist?list=PLAYLIST-ID' },
+window.ARCHIVE_LIBRARY = [
+  {
+    id: 'aria',
+    name: "Aria Matsuda",
+    type: 'characters',
+    h: 260,
+    portrait: 'portraits/aria.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/14c25961-06dc-4a47-9bc9-e9ed2cb7d883?sh=XAnJdsVZuQnkrvEb',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://www.youtube.com/playlist?list=PLgYFFEvmLdtgyY2bypV8wcsAIbbxSPv15',
+    tracks: [
+      // Add music here.
+    ],
+  },
+  {
+    id: 'kouji',
+    name: "Kouji Yoshinari",
+    type: 'characters',
+    h: 301,
+    portrait: 'portraits/kouji.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://www.youtube.com/playlist?list=PLgYFFEvmLdtgA_NJ81ckFhtXulDENuC4J',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Try Again, Lady Luck!',
+        versions:
+        [
+          'https://suno.com/song/375c2c15-3d63-4122-a4c2-ba39a0fa8c72?sh=szXcYGSx2s8JKod4',
+          'https://suno.com/song/550552cf-5044-4b5f-9fa6-1e61a12ec967?sh=MO2i5zkNtUkulZ34',
+        ],
+      },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/93d02fff-ff8a-450c-98a9-3270be9f4a9a?sh=tQ6rAomWhvdBpbaB',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'juno',
+    name: "Juno Enyo",
+    type: 'characters',
+    h: 342,
+    portrait: 'portraits/juno.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://youtube.com/playlist?list=PLgYFFEvmLdtiDHUjQduamTPXb2SpNRMD1&si=gyhV9q2ZFKj020MJ',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: TREADLINE',
+        versions:
+        [
+          'https://suno.com/song/e77bc11d-be4e-4439-992d-2f18eb287612?sh=l5WI7eqTJJ3qu6Vd',
+          'https://suno.com/song/fb2dcbbb-1773-4bcd-aa0d-3f3577cd2e7f?sh=qsfjXMzlz8iZNQkO',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'tokiko',
+    name: "Tokiko Crowley",
+    type: 'characters',
+    h: 23,
+    portrait: 'portraits/tokiko.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Get It Right',
+        versions:
+        [
+          'https://suno.com/song/5ed8a737-45d3-4b4b-ae79-ceab32364148?sh=b4vloWDcC9XmvkyU',
+          'https://suno.com/song/68d5e935-e80f-440c-9377-52edf0627fa2?sh=B0xGEZfaT8cIa5zI',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'damian',
+    name: "Damian Crosse",
+    type: 'characters',
+    h: 64,
+    portrait: 'portraits/damian.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: 85%',
+        versions:
+        [
+          'https://suno.com/song/8599dcd4-b29f-49a7-b9a4-9f30ffc0c10d',
+          'https://suno.com/song/2c8f0b9e-9b79-4c4a-823d-094ba3d30835',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'ludo',
+    name: "Ludo Ebizuka",
+    type: 'characters',
+    h: 105,
+    portrait: 'portraits/ludo.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: The Quiet Proof',
+        versions:
+        [
+          'https://suno.com/song/1e427076-dc05-46dd-a6ca-0f6b135023cc',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'daika',
+    name: "Daika Nori",
+    type: 'characters',
+    h: 146,
+    portrait: 'portraits/daika.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: When Wishes Wake',
+        versions:
+        [
+          'https://suno.com/song/9e4bed21-fa42-4b72-bd45-cee70e54bedd?sh=pNL55Miqg9nSP9UM',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'hikari',
+    name: "Hikari Nori",
+    type: 'characters',
+    h: 187,
+    portrait: 'portraits/hikari.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: When Voices Rise',
+        versions:
+        [
+          'https://suno.com/song/14072a55-4785-48b7-9adf-5ec173d2c64b?sh=ktE7FuLQKazybyng',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'luxi',
+    name: "Luxi Deathhorn",
+    type: 'characters',
+    h: 228,
+    portrait: 'portraits/luxi.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      // Add music here.
+    ],
+  },
+  {
+    id: 'milo',
+    name: "Milo Celestian",
+    type: 'characters',
+    h: 269,
+    portrait: 'portraits/milo.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: A Magic Trick',
+        versions:
+        [
+          'https://suno.com/song/ab76d56c-85f3-4fee-990f-204d6bfb408c?sh=k2dn2mNMrUQBVkrg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'meggie',
+    name: "Meggie Harmon",
+    type: 'characters',
+    h: 310,
+    portrait: 'portraits/meggie.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Shrapnel Truth',
+        versions:
+        [
+          'https://suno.com/song/c8ace501-229c-4080-a3dd-9d49c06c7a5a?sh=7hUA82HTPE08yuwt',
+          'https://suno.com/song/7e96dee0-fed2-4ee2-ac84-6cb31ee7e0ee?sh=HDJvgNgMnNH2yyMZ',
+          'https://suno.com/song/797755b1-4afa-4dc6-9089-afffbd8127e2?sh=MP4QON0hmc97YGE3',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'ruby',
+    name: "Ruby Meadows",
+    type: 'characters',
+    h: 351,
+    portrait: 'portraits/ruby.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Red Mist Soliloquy',
+        versions:
+        [
+          'https://suno.com/song/e8c78424-986b-40a0-95b1-a701b75e0ab7?sh=gkEcQpnD2V6LbwMx',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'fate',
+    name: "Fate NightLock",
+    type: 'characters',
+    h: 32,
+    portrait: 'portraits/fate.webp',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Shrapnel Truth',
+        versions:
+        [
+          'https://suno.com/song/67733a0b-109b-4aa1-a9fd-ca508f70541a?sh=6tHgbhWOaJJiSIbf',
+          'https://suno.com/song/c26fb00f-5697-4e6d-9a20-cb8678635522?sh=MUp5zjsFs7bzfwUJ',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'adair',
+    name: "Adair Nexus",
+    type: 'characters',
+    h: 73,
+    portrait: 'portraits/adair.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/0afc0b44-a5f8-40b8-9e83-573c980a45a0',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://www.youtube.com/playlist?list=PL74Y05DMfJIrCjKj7GOXh1mDjAXxloubd',
+    tracks: [
+    ],
+  },
+  {
+    id: 'tyler',
+    name: "Tyler Ezra",
+    type: 'characters',
+    h: 114,
+    portrait: 'portraits/tyler.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/692f8a93-49ca-4ca2-bd96-b0788dacd890',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://youtube.com/playlist?list=PL74Y05DMfJIoh6wPvDXURRkdyycl9CzDB&si=SdRYOcJC-_XhOOU1',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: One Step Ahead',
+        versions:
+        [
+          'https://suno.com/song/fc1e4c69-564c-4564-b32d-e854591ae24e',
+          'https://suno.com/song/d0db9221-3821-4e5f-b157-6ac05359bbf2',
+        ],
+      },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/c581d233-767f-438a-b73e-998108c6ef71',
+          'https://suno.com/song/cf27c72d-cd79-4da4-81c5-82d3d252b04a',
+          'https://suno.com/song/b0305adb-7caf-40f1-8691-654ac9d6e5f2',
+        ],
+      },
+      { provider: 'suno', title: 'Instrumentals',
+        versions:
+        [
+          'https://suno.com/song/28600efa-a4f5-44dd-a1f9-ffc6c36b29bd',
+          'https://suno.com/song/b5bfc477-f466-4db7-8d6f-43a7e4994f0a',
+          'https://suno.com/song/0bccbba2-e3c9-443c-b116-cd40ca2568c4',
+          'https://suno.com/song/7abdd59d-2ca4-489b-9163-c42e2b3939c9',
+          'https://suno.com/song/172e5542-4f6d-451a-8d84-d119576f97df',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'jacey',
+    name: "Jacey Cosmo",
+    type: 'characters',
+    h: 155,
+    portrait: 'portraits/jacey.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/6592cbf3-3af5-4e11-b121-4866775dc753',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://youtube.com/playlist?list=PL74Y05DMfJIo-n3aM3-szW5S9cR33_OSo&si=pMmIaaJw_A-4x4kS',
+    tracks: [
+      { provider: 'suno', title: 'Theme Song: Hidden Clue',
+        versions:
+        [
+          'https://suno.com/song/53bd9b41-6b92-4c7a-8fbb-2bfe8acf534f',
+          'https://suno.com/song/d201134a-b911-4f5f-9e6a-20f07615c923',
+          'https://suno.com/song/39d60200-ae60-4aa3-8d19-2f5eaec25312',
+        ],
+      },
+      { provider: 'suno', title: 'Instrumentals',
+        versions:
+        [
+          'https://suno.com/song/43896240-f087-441f-be54-a2067d7d9d2b',
+          'https://suno.com/song/c73bd865-e28f-4460-82e7-6d8007103cc2',
+          'https://suno.com/song/82fa729f-a959-478f-a7a3-251347cd7f45',
+        ],
+      },
+      { provider: 'suno', title: 'Mao Fushimi',
+        versions:
+        [
+          'https://suno.com/song/dff870c7-82b9-484d-bc94-8d4d053baa63',
+          'https://suno.com/song/c6f15ff9-3a3a-4d31-a364-0f3dcc1f6175',
+          '',
+        ],
+      },
+      { provider: 'suno', title: 'Naoya Takahoshi',
+        versions:
+        [
+          'https://suno.com/song/9d64f0a5-35fd-41f5-b5af-25d0530f4442',
+          'https://suno.com/song/d6dfd435-e3bb-4132-b3fd-8be456a3c110',
+          '',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'alice',
+    name: "Alice Nexus",
+    type: 'characters',
+    h: 196,
+    portrait: 'portraits/alice.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/f5360103-3181-4372-8be9-82d00cbb9869',
+    spotifyPlaylist: '',
+    youtubePlaylist: 'https://www.youtube.com/playlist?list=PL74Y05DMfJIoWPLn2gj-qR5N4gwfqnFEM',
+    tracks: [
+      // Add music here.
+    ],
+  },
+  // Add story collections here, for example:
+  // { id: 'book-one', name: 'Book title', type: 'stories', h: 45,
+  //   portrait: '', desc: '', sunoPlaylist: '', spotifyPlaylist: '', youtubePlaylist: '', tracks: [] },
+];

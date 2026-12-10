@@ -124,6 +124,14 @@
       "tags": ["map", "student handbook"]
     },
     {
+      "title": "Soundtrack Archive",
+      "file": "tools/apps/Soundtrack Archive/index",
+      "icon": "▧",
+      "accent": "#79efb4",
+      "description": "Crossover AU Music",
+      "tags": ["music", "au"]
+    },
+    {
       "title": "Funeral Meme Generator",
       "file": "tools/apps/funeral_meme_generator.html",
       "icon": "▧",

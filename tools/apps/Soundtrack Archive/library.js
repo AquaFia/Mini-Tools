@@ -45,6 +45,9 @@ window.ARCHIVE_LIBRARY = [
         versions:
         [
           'https://suno.com/song/93d02fff-ff8a-450c-98a9-3270be9f4a9a?sh=tQ6rAomWhvdBpbaB',
+          'https://suno.com/song/9514f0b6-cc5e-4fa8-b02d-c26d916e71f1?sh=uUunM9XViQuZ4skZ',
+          'https://suno.com/song/50ce75e2-86d3-481a-9817-21aecdbbeb03?sh=AQVt2YIDnZX5hhlt',
+          'https://suno.com/song/fb0bd6d6-e814-4170-87a6-5d2bdc834d62?sh=h57RlRVYqfPpghUw',
         ],
       },
     ],
@@ -60,7 +63,13 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: 'https://youtube.com/playlist?list=PLgYFFEvmLdtiDHUjQduamTPXb2SpNRMD1&si=gyhV9q2ZFKj020MJ',
     tracks: [
-      { provider: 'suno', title: 'Theme Song: TREADLINE',
+      { provider: 'suno', title: 'Theme Song: Phoenix Rising',
+        versions:
+        [
+          'https://suno.com/song/bcc55025-731a-41ce-bdf1-d8b88c2af2a7?sh=zrSPfVOwcx35hG6L',
+        ],
+      },
+      { provider: 'suno', title: 'Other Songs',
         versions:
         [
           'https://suno.com/song/e77bc11d-be4e-4439-992d-2f18eb287612?sh=l5WI7eqTJJ3qu6Vd',
@@ -145,6 +154,12 @@ window.ARCHIVE_LIBRARY = [
           'https://suno.com/song/9e4bed21-fa42-4b72-bd45-cee70e54bedd?sh=pNL55Miqg9nSP9UM',
         ],
       },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/3b948c1f-3134-4f25-81af-c0f169498c28?sh=Z5BaXffGSGqZiBeq',
+        ],
+      },
     ],
   },
   {
@@ -164,6 +179,12 @@ window.ARCHIVE_LIBRARY = [
           'https://suno.com/song/14072a55-4785-48b7-9adf-5ec173d2c64b?sh=ktE7FuLQKazybyng',
         ],
       },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/3b948c1f-3134-4f25-81af-c0f169498c28?sh=Z5BaXffGSGqZiBeq',
+        ],
+      },
     ],
   },
   {
@@ -177,7 +198,12 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: '',
     tracks: [
-      // Add music here.
+      { provider: 'suno', title: 'Theme Song: ???',
+        versions:
+        [
+          '',
+        ],
+      },
     ],
   },
   {
@@ -195,6 +221,13 @@ window.ARCHIVE_LIBRARY = [
         versions:
         [
           'https://suno.com/song/ab76d56c-85f3-4fee-990f-204d6bfb408c?sh=k2dn2mNMrUQBVkrg',
+        ],
+      },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/50ce75e2-86d3-481a-9817-21aecdbbeb03?sh=AQVt2YIDnZX5hhlt',
+          'https://suno.com/song/fb0bd6d6-e814-4170-87a6-5d2bdc834d62?sh=h57RlRVYqfPpghUw',
         ],
       },
     ],
@@ -270,6 +303,12 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: 'https://www.youtube.com/playlist?list=PL74Y05DMfJIrCjKj7GOXh1mDjAXxloubd',
     tracks: [
+      { provider: 'suno', title: 'Theme Song: ???',
+        versions:
+        [
+          '',
+        ],
+      },
     ],
   },
   {
@@ -366,10 +405,107 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: 'https://www.youtube.com/playlist?list=PL74Y05DMfJIoWPLn2gj-qR5N4gwfqnFEM',
     tracks: [
-      // Add music here.
+      { provider: 'suno', title: 'Theme Song: ???',
+        versions:
+        [
+          '',
+        ],
+      },
+      { provider: 'suno', title: 'Instrumentals',
+        versions:
+        [
+          'https://suno.com/song/c25b1d48-237e-480a-94d9-4047be6a21e4',
+          'https://suno.com/song/e1a8095f-a907-4730-8e6e-8d74e4276d4c',
+          '',
+        ],
+      },
     ],
   },
   // Add story collections here, for example:
   // { id: 'book-one', name: 'Book title', type: 'stories', h: 45,
   //   portrait: '', desc: '', sunoPlaylist: '', spotifyPlaylist: '', youtubePlaylist: '', tracks: [] },
+  {
+    id: 'trials',
+    name: "Trial Songs",
+    type: 'stories',
+    h: 0,
+    portrait: '',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Demo Trial',
+        versions:
+        [
+          'https://suno.com/song/68eac8c0-d54c-4c0e-97bf-3277c2c75129?sh=Zz0bvTRZxgNyLZSo',
+          'https://suno.com/song/3d6e93a0-d30c-44b9-9b28-87e7cf192a0b?sh=64TrYeTU5no5ZCli',
+        ],
+      },
+      { provider: 'suno', title: 'First Trial',
+        versions:
+        [
+          'https://suno.com/song/8f9848a2-e5ad-497c-931f-384b80056bd9?sh=KSLFxhFq10Q4IUG0',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'bodies',
+    name: "Body Discovery Songs",
+    type: 'stories',
+    h: 0,
+    portrait: '',
+    desc: '',
+    sunoPlaylist: '',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Saya',
+        versions:
+        [
+          'https://suno.com/song/46a8e25d-d579-453b-b903-da2707a88948?sh=Si89wBlbhstxwo0K',
+          'https://suno.com/song/a618d9a4-339b-4c28-8a72-34dd8b075eb5?sh=ZQDJKwg2cHtRUdQW',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'kwt',
+    name: "Kidnapped With Ty",
+    type: 'stories',
+    h: 0,
+    portrait: 'portraits/kwt.webp',
+    desc: '',
+    sunoPlaylist: 'https://suno.com/playlist/35101c67-7a97-4f6c-8079-0e1784591d10?sh=VFtvMdACqrsisZ0z',
+    spotifyPlaylist: '',
+    youtubePlaylist: '',
+    tracks: [
+      { provider: 'suno', title: 'Jacey',
+        versions:
+        [
+          'https://suno.com/song/d8526798-d348-476e-b108-5af69c930df1',
+        ],
+      },
+      { provider: 'suno', title: 'Kouji',
+        versions:
+        [
+          'https://suno.com/song/6a24489c-2e03-445e-a167-0e25135447dc',
+        ],
+      },
+      { provider: 'suno', title: 'Tyler',
+        versions:
+        [
+          'https://suno.com/song/693d41eb-b0e0-4872-a322-7a8e4a570cfc',
+        ],
+      },
+      { provider: 'suno', title: 'Meggie',
+        versions:
+        [
+          'https://suno.com/song/f5c333b9-562a-45db-a17b-e7ac02efe985',
+          'https://suno.com/song/cf549e6d-95ee-4752-835b-57543465a183',
+        ],
+      },
+    ],
+  },
 ];

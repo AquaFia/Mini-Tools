@@ -45,3 +45,6 @@ Pin controls share the external-link row below each embed. The pinned header use
 
 ## v0.21
 Removed overridden CSS and redundant URL checks; reused the validated embed URL for pinned-player matching. Clicking the active tab no longer rebuilds players. Library and portrait assets are unchanged.
+
+## v0.22
+The archive starts with no selected collection. Switching between Characters and Stories also leaves the collection unselected until a name is clicked. A contextual prompt appears in the detail panel, and pinned playback remains mounted during navigation.

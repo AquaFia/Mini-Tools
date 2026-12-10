@@ -24,3 +24,6 @@ Set `sunoPlaylist` on a collection to link its full Suno playlist or album. Set 
 
 ## Hosting
 Upload index.html, library.js and portraits/ to the root of your GitHub Pages repository. HTTPS is recommended for YouTube (local files may cause error 153). Spotify may provide previews only. Noindex is not access control; public GitHub Pages exposes the files and links to visitors.
+
+## v0.14
+The collection browser shows names only, in compact rows (two columns on narrow screens). The selected collection retains its portrait. The `h` field is a hue in degrees used by the fallback portrait gradient; it does not change the whole page theme.

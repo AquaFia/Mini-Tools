@@ -23,7 +23,6 @@ input { background: #12121d; color: #eee; border: 1px solid #484057; border-radi
 .hero h2 { font-size: clamp(22px,3vw,34px); margin: 8px 0; line-height: 1.15; overflow-wrap: anywhere; }
 .hero .cover { font-size: 58px; }
 .section { border-top: 1px solid #373348; padding: 18px 0; }
-.section h3 { margin: 0 0 10px; }
 .empty { color: #aaa3b7; font-size: 13px; }
 iframe { border: 0; width: 100%; border-radius: 10px; }
 footer { max-width: 1800px; margin: auto; padding: 0 clamp(12px,2.5vw,32px) 25px; color: #aaa3b7; font-size: 12px; }
@@ -34,7 +33,7 @@ footer { max-width: 1800px; margin: auto; padding: 0 clamp(12px,2.5vw,32px) 25px
 .inline-player iframe { display: block; }
 .inline-player .suno-embed { height: 150px; }
 @media (max-width: 600px) { .inline-player .suno-embed { height: 100px; } }
-.inline-player a { display: inline-block; font-size: 12px; margin-top: 5px; }
+.inline-player a { display: inline-block; font-size: 12px; }
 .inline-player:has(.suno-embed) { margin-bottom: 10px; }
 .section-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 10px; }
 .section-heading h3 { margin: 0; font-size: clamp(15px,2vw,18px); overflow-wrap: anywhere; }
@@ -45,16 +44,36 @@ footer { max-width: 1800px; margin: auto; padding: 0 clamp(12px,2.5vw,32px) 25px
 .tile-name { min-width: 0; overflow-wrap: anywhere; }
 .entry-count { flex: none; min-width: 24px; padding: 2px 6px; border-radius: 6px; text-align: center; font-size: 11px; font-variant-numeric: tabular-nums; color: #d7baf5; background: #30263e; }
 .tile.active .entry-count { background: #58436e; color: #fff; }
-.inline-player .youtube-embed { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; }
+.inline-player .youtube-embed { width: 100%; height: auto; aspect-ratio: 16 / 9; }
 @media(min-width:761px){aside{position:sticky;top:12px;max-height:calc(100dvh - 24px);overflow:auto}}
 @media(max-width:760px){main{grid-template-columns:minmax(0,1fr);gap:12px}aside{position:static;max-height:none}#library{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:clamp(85px,22vw,130px) minmax(0,1fr)}.tile{min-height:42px;padding:7px 9px}}
 @media(max-width:360px){#library{grid-template-columns:1fr}.tabs button{padding:8px}.hero{gap:10px}.section-heading{align-items:flex-start}.playlist-link{font-size:12px}}
-</style></head><body><header><div class="eyebrow">Danganronpa • Crossover AU</div><h1>Soundtrack Archive</h1><p>Character themes, original songs and the music behind the story.</p></header><main><aside><div class="tabs"><button id="chars" class="active">Characters</button><button id="stories">Stories</button></div><input id="search" placeholder="Search collections…" aria-label="Search collections"><div id="library"></div><p class="empty">Select a collection to browse its music.</p></aside><article><div id="detail"></div></article></main><footer>Source-managed archive • Library updates are made in library.js. Noindex is a search-engine request, not access control. External platforms control playback and availability.</footer>
+
+header { display:grid; grid-template-columns:minmax(0,1fr) minmax(0, min(40%, 380px)); gap:16px; align-items:center; }
+header:not(:has(#pinned:not([hidden]))) { grid-template-columns:minmax(0,1fr); }
+#pinned { min-width:0; background:#191925; border:1px solid #65517f; border-radius:10px; padding:8px; }
+#pinned[hidden] { display:none; }
+.pin-heading { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px; }
+.pin-heading button { font-size:12px; padding:5px 9px; }
+.player-actions { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; margin-top:5px; font-size:12px; }
+.player-actions .pin-button { background:none; border:0; color:#c6a9f1; padding:0; font:inherit; text-decoration:underline; }
+.player-actions .pin-button:hover { color:#fff; }
+#pinned .suno-embed { height:100px; }
+#pinned .spotify-embed { height:152px; }
+#pinned .empty { margin:4px 0 0; }
+.pinned-note { font-size:13px; color:#d7baf5; margin:6px 0; }
+#pinned .inline-player { margin:0; }
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style></head><body><header><div><div class="eyebrow">Danganronpa • Crossover AU</div><h1>Soundtrack Archive</h1><p>Character themes, original songs and the music behind the story.</p></div><section id="pinned" aria-label="Pinned player" hidden><div class="pin-heading"><div><div class="eyebrow">Pinned player</div><strong id="pinned-name"></strong></div><button id="unpin" type="button">Close player</button></div><div id="pinned-player"></div></section></header><main><aside><div class="tabs"><button id="chars" class="active">Characters</button><button id="stories">Stories</button></div><input id="search" placeholder="Search collections…" aria-label="Search collections"><div id="library"></div><p class="empty">Select a collection to browse its music.</p></aside><article><div id="detail"></div></article></main><footer>Source-managed archive • Library updates are made in library.js. Noindex is a search-engine request, not access control. External platforms control playback and availability.</footer>
 <script src="library.js"></script>
 <script>
-const data=window.ARCHIVE_LIBRARY||[]; let mode='characters',selected=data[0]?.id;const $=id=>document.getElementById(id);function el(tag,txt,cls){let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
+const data=window.ARCHIVE_LIBRARY||[]; let mode='characters',selected=data.find(x=>x.type===mode)?.id;const $=id=>document.getElementById(id);function el(tag,txt,cls){let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
 function current(){return data.find(x=>x.id===selected)}function cover(c){let n=el('div',c.name.split(' ').slice(0,2).map(s=>s[0]).join(''),'cover');n.style.setProperty('--h',c.h);if(c.portrait){let im=el('img');im.src=c.portrait;im.alt=c.name+' portrait';im.onerror=()=>im.remove();n.append(im)}return n}function list(){let root=$('library');root.replaceChildren();let q=$('search').value.toLowerCase();data.filter(c=>c.type===mode&&c.name.toLowerCase().includes(q)).forEach(c=>{let b=el('button',undefined,'tile'+(c.id===selected?' active':''));const count=collectionMusic(c).length+(sunoPlaylist(c)?1:0);b.append(el('span',c.name,'tile-name'),el('small',String(count),'entry-count'));b.setAttribute('aria-label',c.name+', '+count+' music entries');b.setAttribute('aria-pressed',String(c.id===selected));b.onclick=()=>{if(selected!==c.id){selected=c.id;render()}};root.append(b)});if(!root.children.length)root.append(el('p','No collections yet.','empty'));$('chars').classList.toggle('active',mode==='characters');$('stories').classList.toggle('active',mode==='stories')}
-function embed(t){let u=new URL(t.url);if(u.protocol!=='https:')throw Error('Use an HTTPS song or playlist URL.');let match;if(t.provider==='suno'&&u.hostname==='suno.com'&&(match=u.pathname.match(/^\/song\/([a-f0-9-]{36})\/?$/i)))return 'https://suno.com/embed/'+match[1];if(t.provider==='spotify'&&u.hostname==='open.spotify.com'&&(match=u.pathname.match(/\/playlist\/([a-zA-Z0-9]+)\/?$/)))return 'https://open.spotify.com/embed/playlist/'+match[1];if(t.provider==='youtube'&&['youtube.com','www.youtube.com','music.youtube.com'].includes(u.hostname)&&/^[\w-]+$/.test(u.searchParams.get('list')||''))return 'https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(u.searchParams.get('list'));throw Error('Use the full song or playlist URL for the selected provider.')}function player(t){let root=el('div',undefined,'inline-player');let url;try{url=embed(t)}catch(e){root.append(el('p',e.message,'empty'));return root;}let frame=el('iframe');frame.loading="lazy";frame.src=url;frame.title=t.title || t.provider+' music player';frame.className=t.provider+'-embed';if(t.provider==='spotify')frame.height=352;frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';root.append(frame);if(t.provider==='suno'){let a=el('a','Open song on Suno');a.href=t.url;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}if(t.provider==='youtube'&&location.protocol==='file:')root.append(el('p','YouTube requires HTTP(S) hosting; local files may trigger Error 153.','empty'));if(t.provider==='spotify')root.append(el('p','Full playback depends on Spotify account and browser conditions.','empty'));return root;}
+function embed(t){let u=new URL(t.url);if(u.protocol!=='https:')throw Error('Use an HTTPS song or playlist URL.');let match;if(t.provider==='suno'&&u.hostname==='suno.com'&&(match=u.pathname.match(/^\/song\/([a-f0-9-]{36})\/?$/i)))return 'https://suno.com/embed/'+match[1];if(t.provider==='spotify'&&u.hostname==='open.spotify.com'&&(match=u.pathname.match(/\/playlist\/([a-zA-Z0-9]+)\/?$/)))return 'https://open.spotify.com/embed/playlist/'+match[1];if(t.provider==='youtube'&&['youtube.com','www.youtube.com','music.youtube.com'].includes(u.hostname)&&/^[\w-]+$/.test(u.searchParams.get('list')||''))return 'https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(u.searchParams.get('list'));throw Error('Use the full song or playlist URL for the selected provider.')}let pinned=null;
+function pinKey(t,c){return c.id+"|"+embed(t)}
+function pin(t,c){const key=pinKey(t,c);if(pinned?.key!==key){pinned={key};$("pinned-name").textContent=c.name;$("pinned-player").replaceChildren(player(t,c,true));$("pinned").hidden=false;render();}$("pinned").scrollIntoView({block:"start",behavior:"smooth"});}
+$("unpin").onclick=()=>{pinned=null;$("pinned-player").replaceChildren();$("pinned").hidden=true;render();};
+function player(t,c,isPinned=false){let root=el('div',undefined,'inline-player');let url;try{url=embed(t)}catch(e){root.append(el('p',e.message,'empty'));return root;}if(!isPinned && pinned?.key===c.id+"|"+url){const a=el('a','Playing area: pinned player ↑','pinned-note');a.href='#pinned';root.append(a);return root;}let frame=el('iframe');frame.loading=isPinned?"eager":"lazy";frame.src=url;frame.title=t.title || t.provider+' music player';frame.className=t.provider+'-embed';if(t.provider==='spotify')frame.height=352;frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';root.append(frame);if(!isPinned){const bar=el('div',undefined,'player-actions');const name={suno:'Suno',spotify:'Spotify',youtube:'YouTube'}[t.provider];const a=el('a','Open '+(t.provider==='suno'?'song':'playlist')+' on '+name+' ↗');a.href=t.url;a.target='_blank';a.rel='noopener noreferrer';const b=el('button','Pin player ↑','pin-button');b.type='button';b.onclick=()=>pin(t,c);bar.append(a,b);root.append(bar);}if(t.provider==='youtube'&&location.protocol==='file:')root.append(el('p','YouTube requires HTTP(S) hosting; local files may trigger Error 153.','empty'));if(t.provider==='spotify')root.append(el('p','Full playback depends on Spotify account and browser conditions.','empty'));return root;}
 // A group title is optional; individual native embeds already show their song names.
 function entries(t){
   const items=Array.isArray(t.versions)?t.versions:[t];
@@ -72,7 +91,6 @@ function collectionMusic(c){
     const item={provider,url};
     try{
       const key=embed(item);
-      if(new URL(url).protocol!=='https:')continue;
       if(!music.some(t=>t.provider===provider&&entries(t).some(v=>{try{return embed(v)===key}catch{return false}})))music.push(item);
     }catch{music.push(item)}
   }
@@ -83,7 +101,7 @@ function sunoPlaylist(c){
 }
 function playlistLinks(c,provider,tracks){
   if(provider==='suno')return sunoPlaylist(c)?[sunoPlaylist(c)]:[];
-  return [...new Set(tracks.flatMap(entries).filter(v=>{try{embed(v);return new URL(v.url).protocol==='https:'}catch{return false}}).map(v=>v.url))];
+  return [...new Set(tracks.flatMap(entries).filter(v=>{try{embed(v);return true}catch{return false}}).map(v=>v.url))];
 }
 function render(){
   list();let c=current(),root=$('detail');root.replaceChildren();
@@ -104,11 +122,11 @@ function render(){
     tracks.forEach(t=>{
       const group=el('div',undefined,'versions');
       if(typeof t.title==='string'&&t.title.trim())group.append(el('h4',t.title.trim()));
-      entries(t).forEach(v=>group.append(player(v)));
+      entries(t).forEach(v=>group.append(player(v,c)));
       sec.append(group);
     });root.append(sec);
   }
 }
 
-function switchMode(m){mode=m;selected=data.find(x=>x.type===m)?.id;$('search').value='';render()}$('chars').onclick=()=>switchMode('characters');$('stories').onclick=()=>switchMode('stories');$('search').oninput=list;render();if(!window.ARCHIVE_LIBRARY)$('detail').prepend(el('p','library.js could not load. Keep it next to index.html.'));
+function switchMode(m){if(mode===m)return;mode=m;selected=data.find(x=>x.type===m)?.id;$('search').value='';render()}$('chars').onclick=()=>switchMode('characters');$('stories').onclick=()=>switchMode('stories');$('search').oninput=list;render();if(!window.ARCHIVE_LIBRARY)$('detail').prepend(el('p','library.js could not load. Keep it next to index.html.'));
 </script></body></html>

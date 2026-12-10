@@ -27,3 +27,21 @@ Upload index.html, library.js and portraits/ to the root of your GitHub Pages re
 
 ## v0.14
 The collection browser shows names only, in compact rows (two columns on narrow screens). The selected collection retains its portrait. The `h` field is a hue in degrees used by the fallback portrait gradient; it does not change the whole page theme.
+
+## v0.15
+Name rows display the original music-entry count (one per song group or embedded playlist, plus the full Suno collection link if present). The desktop library stays within the viewport and scrolls independently; narrow screens use a stacked layout. YouTube embeds scale at 16:9; source videos may still contain their own letterboxing.
+
+## v0.16
+Removed obsolete editor, toggle, and shared-player CSS; consolidated responsive rules. Re-selecting the active collection no longer reloads its players. HTTPS URLs are required for embeds. Library data is unchanged.
+
+## v0.17
+Suno players use 100px height on screens up to 600px wide to reduce blank space, and 150px elsewhere. Native player rendering may vary.
+
+## v0.19: pinned player
+Click Pin player beside the external link below an embed, then start playback in the header player. It remains mounted while navigating. Pinning a different item or closing it stops that player. Pinning does not transfer an existing playback position. Other inline embeds behave as before.
+
+## v0.20
+Pin controls share the external-link row below each embed. The pinned header uses a smaller panel and compact Suno/Spotify heights; YouTube retains 16:9. Pinning still starts a fresh player.
+
+## v0.21
+Removed overridden CSS and redundant URL checks; reused the validated embed URL for pinned-player matching. Clicking the active tab no longer rebuilds players. Library and portrait assets are unchanged.

@@ -20,7 +20,24 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: 'https://www.youtube.com/playlist?list=PLgYFFEvmLdtgyY2bypV8wcsAIbbxSPv15',
     tracks: [
-      // Add music here.
+      { provider: 'suno', title: 'Theme Songs',
+        versions:
+        [
+          'https://suno.com/song/ebfcf745-06e1-49de-a142-650b1ef70c70',
+          'https://suno.com/song/3e892772-88ad-4a32-a147-62562aa2e5a8',
+        ],
+      },
+      { provider: 'suno', title: 'Other Songs',
+        versions:
+        [
+          'https://suno.com/song/a4d13fbe-4ce4-4c89-9144-5f92f085d218',
+          'https://suno.com/song/3e06ef35-022e-4337-b20e-6ffb55ba7d0d',
+          'https://suno.com/song/58eeb4d6-7811-496e-9da3-248cfc0b61cb',
+          'https://suno.com/song/da513365-1881-4e08-88df-8a86e11a5e02',
+          'https://suno.com/song/ad59e286-e329-465d-b8af-77c54c3e5a4b',
+          'https://suno.com/song/b153589f-566e-46de-9a93-185b3c09eafb',
+        ],
+      },
     ],
   },
   {
@@ -243,7 +260,7 @@ window.ARCHIVE_LIBRARY = [
     spotifyPlaylist: '',
     youtubePlaylist: '',
     tracks: [
-      { provider: 'suno', title: 'Theme Song: Shrapnel Truth',
+      { provider: 'suno', title: 'Theme Song: This Is A Harmony',
         versions:
         [
           'https://suno.com/song/c8ace501-229c-4080-a3dd-9d49c06c7a5a?sh=7hUA82HTPE08yuwt',

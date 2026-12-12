@@ -433,7 +433,8 @@ window.ARCHIVE_LIBRARY = [
         [
           'https://suno.com/song/c25b1d48-237e-480a-94d9-4047be6a21e4',
           'https://suno.com/song/e1a8095f-a907-4730-8e6e-8d74e4276d4c',
-          '',
+          'https://suno.com/song/60662cd5-d681-486a-8ed3-cfbb03ed0ed9',
+          'https://suno.com/song/e4e66146-1df5-48b9-9cc5-fe3aaf4609f2',
         ],
       },
     ],

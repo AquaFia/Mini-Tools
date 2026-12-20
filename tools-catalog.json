@@ -4,14 +4,6 @@
   "description": "A shelf for standalone HTML experiments, editors, converters, and tiny utilities.",
   "tools": [
     {
-      "title": "Worldscript Compass",
-      "file": "tools/apps/worldbuilding/Worldscript Compass.html",
-      "icon": "✧",
-      "accent": "#a970ff",
-      "description": "Translate text into the custom scripts used across your fictional worlds.",
-      "tags": ["language", "writing", "export", "worldbuilding"]
-    },
-    {
       "title": "Companion Episode Studio",
       "file": "tools/apps/companion/Companion Episode Studio.html",
       "icon": "◇",

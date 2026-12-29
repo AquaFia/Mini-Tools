@@ -5,7 +5,7 @@
   "tools": [
     {
       "title": "Companion Episode Studio",
-      "file": "tools/apps/companion/Companion Episode Studio.html",
+      "file": "https://aquafia.github.io/SHP-Student-Handbook/apps/companions/episode_studio.html",
       "icon": "◇",
       "accent": "#4cc9f0",
       "description": "Build, arrange, validate, import, and export branching companion episodes.",
